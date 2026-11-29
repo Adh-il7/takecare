@@ -1,0 +1,17 @@
+name: Takecare DevSecOps Pipeline
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  django-ci:
+    uses: Adh-il7/devsecops-pipeline/.github/workflows/django-ci.yml@main
+    with:
+      working_directory: "."
