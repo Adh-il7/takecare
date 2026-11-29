@@ -9,7 +9,7 @@ on:
 
 permissions:
   contents: read
-
+  id-token: write
 jobs:
   django-ci:
     uses: Adh-il7/devsecops-pipeline/.github/workflows/django-ci.yml@main
